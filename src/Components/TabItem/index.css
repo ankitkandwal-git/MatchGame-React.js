@@ -1,0 +1,22 @@
+.tab-item{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 0px;
+    margin: 0px;
+    flex-basis: calc(20% - 5px);
+}
+.tab-button{
+    background-color: transparent;
+    border: none;
+    padding: 0px;
+    cursor: pointer;
+    width: 100%;
+}
+.thumbnail-image {
+  width: 100%;
+  height: 120px;
+  display: block;
+  object-fit: cover;
+}

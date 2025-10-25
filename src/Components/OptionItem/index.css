@@ -1,0 +1,21 @@
+.option-item{
+    list-style-type: none;
+    padding: 10px;
+}
+.option-button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    font-family: 'Roboto';
+    font-size: 16px;
+    font-weight: 500;
+    border-bottom: 3px solid transparent;
+}
+.option-button.active{
+    background-color: transparent;
+    color: #fec653;
+    border-bottom: 3px solid #fec653;
+}
